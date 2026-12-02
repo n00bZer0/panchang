@@ -1,0 +1,4 @@
+flask>=3.0.0
+ephem>=4.1.0
+pytz>=2023.3
+astropy>=5.0.0

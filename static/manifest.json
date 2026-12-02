@@ -1,0 +1,24 @@
+{
+  "name": "सनातन दृक पञ्चाङ्ग - सनातन वैदिक पत्रा",
+  "short_name": "दृक पञ्चाङ्ग",
+  "description": "सटीक दृक पञ्चाङ्ग, चौघड़िया, शुभ मुहूर्त, व्रत एवं त्यौहार, नवग्रह गोचर",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#7A0C0C",
+  "theme_color": "#D97706",
+  "icons": [
+    {
+      "src": "/static/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
